@@ -10,6 +10,7 @@
   <a href="https://mind.eeg.fm/#results"><img alt="EEG Models: 61" src="https://img.shields.io/badge/EEG%20Models-61-6F42C1?style=flat-square"></a>
   <a href="https://eeg.fm/benchmarks/datasets/"><img alt="Downstream Tasks: 57" src="https://img.shields.io/badge/Downstream%20Tasks-57-138A75?style=flat-square"></a>
   <a href="https://huggingface.co/OrangeJuicy/mind-eeg"><img alt="Hugging Face weights" src="https://img.shields.io/badge/Hugging%20Face-Weights-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -264,3 +265,7 @@ eeg-arena/
         ├── mind__base.json
         └── mind__large.json
 ```
+
+## 📜 License
+
+The MIND-EEG code is released under the [MIT License](LICENSE).
