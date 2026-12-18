@@ -60,29 +60,29 @@ pip install -r requirements.txt
 You can build any task from raw recordings. Download the recordings from the sources below and follow each provider’s access terms. **<ins>EEG-Arena will automatically build the downstream dataset during evaluation.</ins>**
 
 <details>
-<summary><strong>📋 Download links and evaluation tasks for all 19 datasets</strong></summary>
+<summary><strong>📋 Download links and evaluation tasks for all evaluated datasets</strong></summary>
 
-| Dataset | Task | Dataset \| Task ID used in EEG-Arena | Classes | Source |
-|:---|:---|:---|---:|:---|
-| BCIC-IV-1 | Left-hand vs. foot imagery | <code>bcic_iv_1:<wbr>motor_imagery_left_foot_2class</code> | 2 | [BCI Competition](https://bbci.de/competition/iv/download/) |
-| BCIC-IV-2A | Left- vs. right-hand imagery | <code>bcic_iv_2a:<wbr>motor_imagery_left_right_2class</code> | 2 | [BCI Competition](https://bbci.de/competition/iv/download/) |
-| BCIC-IV-2B | Left- vs. right-hand imagery | <code>bcic_iv_2b:<wbr>motor_imagery_left_right_2class</code> | 2 | [BCI Competition](https://bbci.de/competition/iv/download/) |
-| PhysioNet-MI | Left hand, right hand, both fists or both feet | <code>physionet_eegmmidb:<wbr>motor_imagery_left_right_both_fists_feet_4class</code> | 4 | [PhysioNet](https://physionet.org/content/eegmmidb/1.0.0/) |
-| Large-MI | Individual-finger imagery | <code>figshare_largemi:<wbr>motor_imagery_fingers_5class</code> | 5 | [Figshare](https://springernature.figshare.com/collections/_/3917698) |
-| SHU-MI | Left- vs. right-hand imagery | <code>figshare_shudb:<wbr>motor_imagery_left_right_2class</code> | 2 | [Figshare](https://doi.org/10.6084/m9.figshare.19228725.v1) |
-| Meng2019 | Cursor control (minus vs. plus) | <code>figshare_meng2019:<wbr>cursor_control_minus_plus_2class</code> | 2 | [Figshare](https://figshare.com/articles/online_resource/7959572) |
-| HGD | Left- vs. right-hand imagery | <code>other_highgammadataset:<wbr>motor_imagery_left_right_2class</code> | 2 | [G-Node](https://web.gin.g-node.org/robintibor/high-gamma-dataset/) |
-| OpenBMI | Left- vs. right-hand imagery | <code>other_openbmi:<wbr>motor_imagery_left_right_2class</code> | 2 | [GigaDB](https://gigadb.org/dataset/100542) |
-| CAP-Sleep | Cyclic alternating pattern detection (14 s) | <code>physionet_capslpdb:<wbr>cap_detection_14s_2class</code> | 2 | [PhysioNet](https://physionet.org/content/capslpdb/1.0.0/) |
-| HMC-Sleep | Sleep vs. wake (30 s) | <code>physionet_hmcsleepstaging:<wbr>sleep_wake_detection_30s_2class</code> | 2 | [PhysioNet](https://physionet.org/content/hmc-sleep-staging/1.1/) |
-| UCDDB-Sleep | Sleep staging (30 s) | <code>physionet_ucddb:<wbr>sleep_staging_30s_6class</code> | 6 | [PhysioNet](https://physionet.org/content/ucddb/1.0.0/) |
-| TUSL | Background slowing detection | <code>tuh_eeg_slowing:<wbr>background_slowing_detection_2class</code> | 2 | [TUH](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/) |
-| TUEV | Epileptiform event detection | <code>tuh_eeg_events:<wbr>epileptiform_event_detection_2class</code> | 2 | [TUH](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/) |
-| EEGMat | Mental arithmetic vs. rest | <code>physionet_eegmat:<wbr>mental_arithmetic_rest_2class</code> | 2 | [PhysioNet](https://physionet.org/content/eegmat/1.0.0/) |
-| KUL-AAD | Attended side (left vs. right) | <code>zenodo_kul:<wbr>auditory_attention_attended_side_2class</code> | 2 | [Zenodo](https://zenodo.org/records/4004271) |
-| DTU-AAD | Attended speaker (male vs. female) | <code>zenodo_dtu:<wbr>auditory_attention_male_female_2class</code> | 2 | [Zenodo](https://zenodo.org/records/1199011) |
-| Kaggle-INRIA | P300 feedback (correct vs. incorrect) | <code>kaggle_inria:<wbr>p300_feedback_correctness_2class</code> | 2 | [Kaggle](https://www.kaggle.com/c/inria-bci-challenge/data) |
-| SEED | Emotion recognition | <code>other_seed:<wbr>emotion_recognition_3class</code> | 3 | [BCMI](https://bcmi.sjtu.edu.cn/home/seed/downloads.html) |
+| Dataset | Task | Dataset \| Task ID used in EEG-Arena | Source |
+|:---|:---|:---|:---|
+| BCIC-IV-1 | Left-hand vs. foot imagery | <code>bcic_iv_1:<wbr>motor_imagery_left_foot_2class</code> | [BCI Competition](https://bbci.de/competition/iv/download/) |
+| BCIC-IV-2A | Left- vs. right-hand imagery | <code>bcic_iv_2a:<wbr>motor_imagery_left_right_2class</code> | [BCI Competition](https://bbci.de/competition/iv/download/) |
+| BCIC-IV-2B | Left- vs. right-hand imagery | <code>bcic_iv_2b:<wbr>motor_imagery_left_right_2class</code> | [BCI Competition](https://bbci.de/competition/iv/download/) |
+| PhysioNet-MI | Left hand, right hand, both fists or both feet | <code>physionet_eegmmidb:<wbr>motor_imagery_left_right_both_fists_feet_4class</code> | [PhysioNet](https://physionet.org/content/eegmmidb/1.0.0/) |
+| Large-MI | Individual-finger imagery | <code>figshare_largemi:<wbr>motor_imagery_fingers_5class</code> | [Figshare](https://springernature.figshare.com/collections/_/3917698) |
+| SHU-MI | Left- vs. right-hand imagery | <code>figshare_shudb:<wbr>motor_imagery_left_right_2class</code> | [Figshare](https://doi.org/10.6084/m9.figshare.19228725.v1) |
+| Meng2019 | Cursor control (minus vs. plus) | <code>figshare_meng2019:<wbr>cursor_control_minus_plus_2class</code> | [Figshare](https://figshare.com/articles/online_resource/7959572) |
+| HGD | Left- vs. right-hand imagery | <code>other_highgammadataset:<wbr>motor_imagery_left_right_2class</code> | [G-Node](https://web.gin.g-node.org/robintibor/high-gamma-dataset/) |
+| OpenBMI | Left- vs. right-hand imagery | <code>other_openbmi:<wbr>motor_imagery_left_right_2class</code> | [GigaDB](https://gigadb.org/dataset/100542) |
+| CAP-Sleep | Cyclic alternating pattern detection (14 s) | <code>physionet_capslpdb:<wbr>cap_detection_14s_2class</code> | [PhysioNet](https://physionet.org/content/capslpdb/1.0.0/) |
+| HMC-Sleep | Sleep vs. wake (30 s) | <code>physionet_hmcsleepstaging:<wbr>sleep_wake_detection_30s_2class</code> | [PhysioNet](https://physionet.org/content/hmc-sleep-staging/1.1/) |
+| UCDDB-Sleep | Sleep staging (30 s) | <code>physionet_ucddb:<wbr>sleep_staging_30s_6class</code> | [PhysioNet](https://physionet.org/content/ucddb/1.0.0/) |
+| TUSL | Background slowing detection | <code>tuh_eeg_slowing:<wbr>background_slowing_detection_2class</code> | [TUH](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/) |
+| TUEV | Epileptiform event detection | <code>tuh_eeg_events:<wbr>epileptiform_event_detection_2class</code> | [TUH](https://isip.piconepress.com/projects/nedc/html/tuh_eeg/) |
+| EEGMat | Mental arithmetic vs. rest | <code>physionet_eegmat:<wbr>mental_arithmetic_rest_2class</code> | [PhysioNet](https://physionet.org/content/eegmat/1.0.0/) |
+| KUL-AAD | Attended side (left vs. right) | <code>zenodo_kul:<wbr>auditory_attention_attended_side_2class</code> | [Zenodo](https://zenodo.org/records/4004271) |
+| DTU-AAD | Attended speaker (male vs. female) | <code>zenodo_dtu:<wbr>auditory_attention_male_female_2class</code> | [Zenodo](https://zenodo.org/records/1199011) |
+| Kaggle-INRIA | P300 feedback (correct vs. incorrect) | <code>kaggle_inria:<wbr>p300_feedback_correctness_2class</code> | [Kaggle](https://www.kaggle.com/c/inria-bci-challenge/data) |
+| SEED | Emotion recognition | <code>other_seed:<wbr>emotion_recognition_3class</code> | [BCMI](https://bcmi.sjtu.edu.cn/home/seed/downloads.html) |
 
 </details>
 
