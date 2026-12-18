@@ -1,0 +1,9 @@
+Weights/
+*.safetensors
+*.npy
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.conda/
+.venv/
+.vscode/

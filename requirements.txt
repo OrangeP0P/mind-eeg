@@ -1,0 +1,5 @@
+# Tested with Python 3.11 and PyTorch 2.5.1 (CPU and CUDA 12.1).
+torch==2.5.1
+einops==0.8.2
+numpy==1.26.4
+safetensors==0.7.0
