@@ -210,11 +210,10 @@ mv ./data/.mind-download/caches/reve/*/ ./data/cache/
 
 ### Step 3: 🧠 Prepare the model weights
 
-From the EEG-Arena repository root, use the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/en/guides/cli) to download all four [MIND-EEG checkpoints](https://huggingface.co/OrangeJuicy/mind-eeg/tree/main) (1.17 GB).
+From the EEG-Arena repository root, use the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/en/guides/cli) to download all four [MIND-EEG checkpoints](https://huggingface.co/OrangeJuicy/mind-eeg/tree/main) and their configuration (1.17 GB total).
 
 ```bash
-hf download OrangeJuicy/mind-eeg --include "mind-*.safetensors" \
-  --local-dir models/Weights/MIND
+hf download OrangeJuicy/mind-eeg --local-dir models/Weights/MIND
 ```
 
 Directory structure in EEG-Arena
@@ -224,6 +223,8 @@ eeg-arena/
 └── models/
     └── Weights/
         └── MIND/
+            ├── README.md
+            ├── config.json
             ├── mind-tiny.safetensors
             ├── mind-small.safetensors
             ├── mind-base.safetensors
