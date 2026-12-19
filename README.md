@@ -31,22 +31,32 @@ We pretrained **MIND-EEG** on **800,000 hours of EEG** recorded with different e
 - **Data and model scaling.** Mean balanced accuracy improved with both more pretraining data and larger models.
 - **State-of-the-art performance.** On our large-scale benchmark, MIND-EEG achieved top scores in both cross-subject and within-subject evaluations with full fine-tuning and linear probing.
 
+<a name="pretrained-weights"></a>
+
 ## 🤗 Pretrained Weights
 
-| Model name | Pretraining hours | Hidden dim | Heads | Layers | Download link |
+Use the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/en/guides/cli) to download all four MIND-EEG checkpoints.
+
+```bash
+hf download OrangeJuicy/mind-eeg --local-dir models/Weights/MIND
+```
+
+| Model name | Pretraining hours | Hidden dim | Heads | Layers | Weights |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **MIND-Tiny** | 800k | 384 | 6 | 10 | [Download](https://huggingface.co/OrangeJuicy/mind-eeg/resolve/main/mind-tiny.safetensors?download=true) |
-| **MIND-Small** | 800k | 384 | 6 | 22 | [Download](https://huggingface.co/OrangeJuicy/mind-eeg/resolve/main/mind-small.safetensors?download=true) |
-| **MIND-Base** | 800k | 512 | 8 | 22 | [Download](https://huggingface.co/OrangeJuicy/mind-eeg/resolve/main/mind-base.safetensors?download=true) |
-| **MIND-Large** | 800k | 640 | 10 | 22 | [Download](https://huggingface.co/OrangeJuicy/mind-eeg/resolve/main/mind-large.safetensors?download=true) |
-| **MIND-Huge** | 1000K | — | — | — | Coming Soon |
-| **MIND-Giant** | 1000K | — | — | — | Coming Soon |
+| MIND-Tiny | 800k | 384 | 6 | 10 | [🤗 Hugging Face](https://huggingface.co/OrangeJuicy/mind-eeg) |
+| MIND-Small | 800k | 384 | 6 | 22 | [🤗 Hugging Face](https://huggingface.co/OrangeJuicy/mind-eeg) |
+| MIND-Base | 800k | 512 | 8 | 22 | [🤗 Hugging Face](https://huggingface.co/OrangeJuicy/mind-eeg) |
+| MIND-Large | 800k | 640 | 10 | 22 | [🤗 Hugging Face](https://huggingface.co/OrangeJuicy/mind-eeg) |
+| MIND-Huge | 1000K | — | — | — | Coming Soon |
+| MIND-Giant | 1000K | — | — | — | Coming Soon |
 
 <a name="quick-start"></a>
 
 ## 🚀 Quick Start
 
 ### Step 1: 📦 Install [EEG-Arena](https://github.com/OrangeP0P/eeg-arena)
+
+EEG-Arena is a large-scale benchmarking platform for EEG models, covering **57 downstream tasks** and **74 EEG models**.
 
 ```bash
 git clone https://github.com/OrangeP0P/eeg-arena.git
