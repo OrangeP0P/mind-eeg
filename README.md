@@ -56,7 +56,7 @@ hf download OrangeJuicy/mind-eeg --local-dir models/Weights/MIND
 
 ### Step 1: 📦 Install [EEG-Arena](https://github.com/OrangeP0P/eeg-arena)
 
-EEG-Arena is a large-scale benchmarking platform for EEG models, covering **57 downstream tasks** and **74 EEG models**.
+EEG-Arena is a large-scale benchmarking platform for EEG models, covering **74 downstream tasks** and **61 EEG models**.
 
 ```bash
 git clone https://github.com/OrangeP0P/eeg-arena.git
